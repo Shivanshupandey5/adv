@@ -1,3 +1,2 @@
 # adv
-Exploring Dev
-.
+Exploring Dev.
